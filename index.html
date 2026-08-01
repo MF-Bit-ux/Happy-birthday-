@@ -1,15 +1,39 @@
+
 <!DOCTYPE html>
-‎<html lang="en">
-‎<head>
-‎    <meta charset="UTF-8">
-‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-‎    <title>A Special Surprise For You!</title>
-‎    <style>
-‎        * { box-sizing: border-box; font-family: 'Arial', sans-serif; margin: 0; padding: 0; }
-‎        body { background: linear-gradient(135deg, #ffe6e6, #ffb3b3); display: flex; justify-content: center; align-items: center; min-height: 100vh; text-align: center; }
-‎        .screen { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 400px; width: 90%; display: none; transform: scale(0.9); transition: 0.3s ease-in-out; }
-‎        .active { display: block; transform: scale(1); }
-‎        h2 { color: #d63031; margin-bottom: 15px; }
-‎        input { width: 100%; padding: 12px; margin: 15px 0; border: 2px solid #ff7675; border-radius: 8px; text-align: center; font-size: 16px; }
-‎        button { background: #d63031; color: white; border: none; padding: 12px 25px; font-size: 16px; border-radius: 8px; cursor: pointer; margin: 5px
-‎
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Anas ❤️</title>
+<style>
+* { font-family: 'Arial', sans-serif; margin: 0; padding: 0; }
+body { background: linear-gradient(135deg, #ffe6e6, #ffb3b3); display: flex; justify-content: center; align-items: center; min-height: 100vh; text-align: center; }
+.screen { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 400px; width: 90%; display: none; }
+.active { display: block; }
+h2 { color: #d63031; margin-bottom: 15px; }
+input { width: 100%; padding: 12px; margin: 15px 0; border: 2px solid #ff7675; border-radius: 8px; text-align: center; font-size: 16px; }
+button { background: #d63031; color: white; border: none; padding: 12px 25px; font-size: 16px; border-radius: 8px; cursor: pointer; margin: 5px; font-weight: bold; }
+img { width: 100%; border-radius: 15px; margin: 15px 0; }
+</style>
+</head>
+<body>
+
+<div id="screen1" class="screen active">
+<h2>🔒 Private Message</h2>
+<p>Anas ke liye secret code dalein:</p>
+<input type="password" id="code" placeholder="Hint: Try 1234">
+<button onclick="check()">Unlock</button>
+</div>
+
+<div id="screen2" class="screen">
+<h2>✨ Welcome Anas! ✨</h2>
+<p>Kya aap apna surprise kholna chahte hain?</p>
+<button onclick="showYes()">Yes! 😍</button>
+<button onclick="showNo()">No 😢</button>
+</div>
+
+<div id="screen3" class="screen">
+<h2>🎉 Happy Birthday My Dear Husband! 🎉</h2>
+<img src="https://i.imgur.com/xxxxxxx.jpg" alt="Anas Photo">
+<p style="color: #555; font-size: 18px
+  
